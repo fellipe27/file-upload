@@ -54,6 +54,9 @@ R2_ENDPOINT=https://your-account-id.r2.cloudflarestorage.com
 AWS_ACCESS_KEY_ID=your-access-key
 AWS_SECRET_ACCESS_KEY=your-secret-key
 DATABASE_URL=your-database-url
+DATABASE_USERNAME=your-database-username
+DATABASE_PASSWORD=your-database-password
+DATABASE_DB=your-database-name
 ```
 
 ## ▶️ Running th app
