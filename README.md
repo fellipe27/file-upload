@@ -72,11 +72,16 @@ py app/main.py
 Endpoint:
 ```md
 PUT /uploads
-
+```
 Request:
+```md
 Form-data -> file
+```
 
 Response:
+- `201 Created` on success
+- `500 Internal server error` if upload file failed
+```json
 {
     "file_id": "uuid"
 }
@@ -86,8 +91,12 @@ Response:
 Endpoint:
 ```md
 GET /downloads/{file_id}
+```
 
 Response:
+- `200 OK` on success
+- `500 Internal server error` if generate download URL failed
+```json
 {
     "download_url": "signed-url"
 }
