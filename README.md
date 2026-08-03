@@ -16,7 +16,7 @@ A Restful API for file upload and download built with FastAPI, using Cloudflare 
 - **Python-dotenv** - Environment variables
 
 ## 🗂️ Project structure
-```md
+```text
 file-upload/
     - app/
         - api/      # API routes
@@ -70,11 +70,11 @@ py app/main.py
 
 ### Upload file
 Endpoint:
-```md
+```text
 PUT /uploads
 ```
 Request:
-```md
+```text
 Form-data -> file
 ```
 
