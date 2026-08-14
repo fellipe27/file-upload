@@ -35,8 +35,8 @@ pip install -r requirements.txt
 ```
 
 ### 4. Environment variables
-Create a .env file based on .env.example:
-```md
+Create a `.env` file based on .env.example:
+```text
 R2_BUCKET=your-bucket-name
 R2_ENDPOINT=https://your-account-id.r2.cloudflarestorage.com
 AWS_ACCESS_KEY_ID=your-access-key
@@ -77,7 +77,7 @@ Response:
 
 ### Download file
 Endpoint:
-```md
+```text
 GET /downloads/{file_id}
 ```
 
