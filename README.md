@@ -1,33 +1,21 @@
-# 🚀 File upload API
+# File upload API
 A Restful API for file upload and download built with FastAPI, using Cloudflare R2 (S3 compatible storage) and metadata persistence.
 
-## 📌 Features
+## Features
 - Upload files to Cloudflare R2
 - Generate secure pre-signed download URLs
 - Store file metadata in database
 - Fast and async API with FastAPI
 - Auto-generate API docs (Swagger & ReDoc)
 
-## 🛠️ Technologies
+## Technologies
 - **FastAPI** - Web framework
 - **SQLAlchemy** - ORM
 - **Boto3** - S3 integration
 - **Cloudflare R2** - Object storage
 - **Python-dotenv** - Environment variables
 
-## 🗂️ Project structure
-```text
-file-upload/
-    - app/
-        - api/      # API routes
-        - core/     # Configurations
-        - db/       # Database setup
-        - models/   # Database models
-        - schemas/  # Pydantic schemas
-        - main.py   # App entrypoint
-```
-
-## ⚙️ Setup
+## Setup
 ### 1. Clone repository
 ```bash
 git clone https://github.com/fellipe27/file-upload.git
@@ -59,12 +47,12 @@ DATABASE_PASSWORD=your-database-password
 DATABASE_DB=your-database-name
 ```
 
-## ▶️ Running th app
+## Running th app
 ```bash
 py app/main.py
 ```
 
-## 📚 API documentation
+## API documentation
 - [Swagger UI](http://127.0.0.1:8000/docs)
 - [ReDoc](http://127.0.0.1:8000/redoc)
 
@@ -102,13 +90,7 @@ Response:
 }
 ```
 
-## 🔐 Security
-- Environment variables are stored in .env
+## Security
+- Environment variables are stored in `.env`
 - Sensitive data is not committed
 - Download links are time-limited (presigned URLs)
-
-## 📄 License
-MIT
-
-## 👨‍💻 Author
-Developed by **[Paulo Fellipe](https://github.com/fellipe27)**
